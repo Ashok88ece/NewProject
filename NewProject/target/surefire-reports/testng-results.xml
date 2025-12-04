@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T15:34:51 IST" name="Suite" finished-at="2025-12-04T15:34:54 IST" duration-ms="2997">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T15:34:51 IST" name="Test" finished-at="2025-12-04T15:34:54 IST" duration-ms="2997">
+      <class name="TestCase.LoginTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:TestCase.LoginTest@35dab4eb]" started-at="2025-12-04T15:34:44 IST" name="setUp" finished-at="2025-12-04T15:34:51 IST" duration-ms="6961" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="verify_login()[pri:0, instance:TestCase.LoginTest@35dab4eb]" started-at="2025-12-04T15:34:51 IST" name="verify_login" finished-at="2025-12-04T15:34:53 IST" duration-ms="1966" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verify_login -->
+        <test-method signature="productname()[pri:1, instance:TestCase.LoginTest@35dab4eb]" started-at="2025-12-04T15:34:53 IST" name="productname" finished-at="2025-12-04T15:34:53 IST" duration-ms="158" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productname -->
+        <test-method signature="listofproducts()[pri:2, instance:TestCase.LoginTest@35dab4eb]" started-at="2025-12-04T15:34:53 IST" name="listofproducts" finished-at="2025-12-04T15:34:54 IST" duration-ms="673" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- listofproducts -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:TestCase.LoginTest@35dab4eb]" started-at="2025-12-04T15:34:54 IST" name="tearDown" finished-at="2025-12-04T15:34:55 IST" duration-ms="1074" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- TestCase.LoginTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
