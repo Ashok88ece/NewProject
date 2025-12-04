@@ -36,7 +36,7 @@ public class BaseClass {
 		
 		System.setProperty("webdriver.chrome.driver","C:\\Selenium\\chromedriver.exe");
 		
-		logger.info("Starting WebDriver setup...");
+		//logger.info("Starting WebDriver setup...");
 	
 		driver = new ChromeDriver();
 		
@@ -44,6 +44,8 @@ public class BaseClass {
 		logger.info("WebPage Launched");
 		driver.manage().deleteAllCookies();
 		driver.manage().window().maximize();
+		
+		System.out.println("Browser Maximized");
 		
 	    
 		
